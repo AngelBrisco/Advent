@@ -1,0 +1,6 @@
+{
+    "julia.additionalArgs": [
+
+    ],
+    "julia.NumThreads": 16
+}
